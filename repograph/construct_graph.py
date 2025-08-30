@@ -33,7 +33,6 @@ Tag = namedtuple("Tag", "rel_fname fname line name kind category info".split())
 
 
 class CodeGraph:
-
     warned_files = set()
 
     def __init__(
